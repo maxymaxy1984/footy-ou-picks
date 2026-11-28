@@ -7,6 +7,8 @@ on:
     - cron: "43 10 * * 2,5"
     # Backup run the same afternoon, in case GitHub delays or skips the morning one.
     - cron: "13 15 * * 2,5"
+    # Monday morning: settle the weekend picks so the record updates (football-data posts results Sunday night).
+    - cron: "13 8 * * 1"
   workflow_dispatch:        # "Run workflow" button in the Actions tab
 
 permissions:
