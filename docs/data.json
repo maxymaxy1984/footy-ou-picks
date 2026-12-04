@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-02 13:08",
+ "updated": "2026-12-04 19:27",
  "model": {
   "measure": "shots_corners",
-  "lam": 1.4207326059697747,
-  "phi1": 0.8467963685900812,
-  "phi2": 0.19260391285801437,
-  "alpha": -2.4107328786942532,
-  "beta1": 0.0037832576002317917,
-  "beta2": 4.201855015582975,
-  "last_match": "2026-11-30",
-  "n_train": 18733
+  "lam": 1.4206065700940074,
+  "phi1": 0.8459015306845017,
+  "phi2": 0.19286847741906657,
+  "alpha": -2.419468129010141,
+  "beta1": 0.003788812282156867,
+  "beta2": 4.217533185303571,
+  "last_match": "2026-12-03",
+  "n_train": 18774
  },
  "settings": {
   "commission": 0.05,
@@ -17,23 +17,55 @@
   "min_odds": 1.4,
   "max_odds": 4.0
  },
- "fixtures_checked": 17,
+ "fixtures_checked": 77,
  "upcoming": [
   {
-   "league": "E0",
-   "league_name": "English Premier League",
-   "date": "2026-12-02",
-   "time": "20:15",
-   "home": "Aston Villa",
-   "away": "Everton",
+   "league": "SP1",
+   "league_name": "La Liga",
+   "date": "2026-12-05",
+   "time": "13:00",
+   "home": "Santander",
+   "away": "La Coruna",
    "side": "OVER",
-   "p": 0.6026,
-   "fair": 1.66,
-   "back_at": 1.73,
-   "price": 1.73,
-   "edge": 0.0206,
-   "market_p_over": 0.578,
-   "R": 105.31
+   "p": 0.6894,
+   "fair": 1.45,
+   "back_at": 1.5,
+   "price": 1.54,
+   "edge": 0.0431,
+   "market_p_over": 0.6494,
+   "R": 126.22
+  },
+  {
+   "league": "E1",
+   "league_name": "Championship",
+   "date": "2026-12-05",
+   "time": "15:00",
+   "home": "Cardiff",
+   "away": "Lincoln",
+   "side": "OVER",
+   "p": 0.689,
+   "fair": 1.45,
+   "back_at": 1.51,
+   "price": 1.52,
+   "edge": 0.0293,
+   "market_p_over": 0.6579,
+   "R": 116.16
+  },
+  {
+   "league": "F1",
+   "league_name": "Ligue 1",
+   "date": "2026-12-06",
+   "time": "19:45",
+   "home": "Marseille",
+   "away": "Nice",
+   "side": "OVER",
+   "p": 0.6806,
+   "fair": 1.47,
+   "back_at": 1.52,
+   "price": 1.54,
+   "edge": 0.0298,
+   "market_p_over": 0.6494,
+   "R": 115.49
   }
  ],
  "history": [
@@ -196,6 +228,26 @@
    "won": true,
    "bfe": 1.53,
    "pl": 0.522
+  },
+  {
+   "league": "E0",
+   "league_name": "English Premier League",
+   "date": "2026-12-02",
+   "time": "20:15",
+   "home": "Aston Villa",
+   "away": "Everton",
+   "side": "OVER",
+   "p": 0.6026,
+   "fair": 1.66,
+   "back_at": 1.73,
+   "price": 1.73,
+   "edge": 0.0206,
+   "market_p_over": 0.578,
+   "R": 105.31,
+   "goals": 3,
+   "won": true,
+   "bfe": 1.76,
+   "pl": 0.694
   }
  ]
 }
