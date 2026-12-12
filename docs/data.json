@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-09 01:19",
+ "updated": "2026-12-12 03:44",
  "model": {
   "measure": "shots_corners",
-  "lam": 1.4186509515931787,
-  "phi1": 0.8459662830102945,
-  "phi2": 0.19239434579756431,
-  "alpha": -2.4142385084766875,
-  "beta1": 0.003960789622004717,
-  "beta2": 4.182797285979989,
-  "last_match": "2026-12-07",
-  "n_train": 18851
+  "lam": 1.4170666747921246,
+  "phi1": 0.8450678372549039,
+  "phi2": 0.19122980981667959,
+  "alpha": -2.410532177832516,
+  "beta1": 0.003895565790796363,
+  "beta2": 4.183568784210291,
+  "last_match": "2026-12-09",
+  "n_train": 18876
  },
  "settings": {
   "commission": 0.05,
@@ -17,8 +17,25 @@
   "min_odds": 1.4,
   "max_odds": 4.0
  },
- "fixtures_checked": 9,
- "upcoming": [],
+ "fixtures_checked": 82,
+ "upcoming": [
+  {
+   "league": "SP1",
+   "league_name": "La Liga",
+   "date": "2026-12-12",
+   "time": "13:00",
+   "home": "Levante",
+   "away": "Alaves",
+   "side": "OVER",
+   "p": 0.5477,
+   "fair": 1.83,
+   "back_at": 1.91,
+   "price": 1.93,
+   "edge": 0.0316,
+   "market_p_over": 0.5181,
+   "R": 111.51
+  }
+ ],
  "history": [
   {
    "league": "E1",
