@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-16 07:24",
+ "updated": "2026-12-18 16:30",
  "model": {
   "measure": "shots_corners",
-  "lam": 1.4152894033163843,
-  "phi1": 0.8470595589000602,
-  "phi2": 0.1909335341814376,
-  "alpha": -2.412707044597667,
-  "beta1": 0.003873935852874988,
-  "beta2": 4.1886324456219075,
-  "last_match": "2026-12-14",
-  "n_train": 18964
+  "lam": 1.4146729742491448,
+  "phi1": 0.8463868033446782,
+  "phi2": 0.1918870982373433,
+  "alpha": -2.409183101634976,
+  "beta1": 0.0038561298498479583,
+  "beta2": 4.184061570931878,
+  "last_match": "2026-12-15",
+  "n_train": 18968
  },
  "settings": {
   "commission": 0.05,
@@ -17,8 +17,41 @@
   "min_odds": 1.4,
   "max_odds": 4.0
  },
- "fixtures_checked": 1,
- "upcoming": [],
+ "fixtures_checked": 92,
+ "upcoming": [
+  {
+   "league": "I1",
+   "league_name": "Serie A",
+   "date": "2026-12-18",
+   "time": "17:30",
+   "home": "Frosinone",
+   "away": "Lazio",
+   "side": "OVER",
+   "p": 0.7484,
+   "fair": 1.34,
+   "back_at": 1.38,
+   "price": 1.42,
+   "edge": 0.0471,
+   "market_p_over": 0.7042,
+   "R": 143.39
+  },
+  {
+   "league": "E3",
+   "league_name": "League Two",
+   "date": "2026-12-19",
+   "time": "15:00",
+   "home": "Walsall",
+   "away": "Shrewsbury",
+   "side": "OVER",
+   "p": 0.625,
+   "fair": 1.6,
+   "back_at": 1.67,
+   "price": 1.67,
+   "edge": 0.0228,
+   "market_p_over": 0.5988,
+   "R": 107.5
+  }
+ ],
  "history": [
   {
    "league": "E1",
