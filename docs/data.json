@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-21 17:52",
+ "updated": "2026-12-22 17:41",
  "model": {
   "measure": "shots_corners",
-  "lam": 1.4146729742491448,
-  "phi1": 0.8463868033446782,
-  "phi2": 0.1918870982373433,
-  "alpha": -2.4091831016349765,
-  "beta1": 0.003856129849847957,
-  "beta2": 4.1840615709318785,
-  "last_match": "2026-12-15",
-  "n_train": 18968
+  "lam": 1.4209113956986372,
+  "phi1": 0.8479262294682848,
+  "phi2": 0.1908435022766606,
+  "alpha": -2.4076927821598177,
+  "beta1": 0.003855008539405821,
+  "beta2": 4.180015360262112,
+  "last_match": "2026-12-21",
+  "n_train": 19061
  },
  "settings": {
   "commission": 0.05,
@@ -17,41 +17,8 @@
   "min_odds": 1.4,
   "max_odds": 4.0
  },
- "fixtures_checked": 2,
- "upcoming": [
-  {
-   "league": "I1",
-   "league_name": "Serie A",
-   "date": "2026-12-18",
-   "time": "17:30",
-   "home": "Frosinone",
-   "away": "Lazio",
-   "side": "OVER",
-   "p": 0.7484,
-   "fair": 1.34,
-   "back_at": 1.38,
-   "price": 1.42,
-   "edge": 0.0471,
-   "market_p_over": 0.7042,
-   "R": 143.39
-  },
-  {
-   "league": "E3",
-   "league_name": "League Two",
-   "date": "2026-12-19",
-   "time": "15:00",
-   "home": "Walsall",
-   "away": "Shrewsbury",
-   "side": "OVER",
-   "p": 0.625,
-   "fair": 1.6,
-   "back_at": 1.67,
-   "price": 1.67,
-   "edge": 0.0228,
-   "market_p_over": 0.5988,
-   "R": 107.5
-  }
- ],
+ "fixtures_checked": 1,
+ "upcoming": [],
  "history": [
   {
    "league": "E1",
@@ -312,6 +279,46 @@
    "won": true,
    "bfe": 1.99,
    "pl": 0.883
+  },
+  {
+   "league": "I1",
+   "league_name": "Serie A",
+   "date": "2026-12-18",
+   "time": "17:30",
+   "home": "Frosinone",
+   "away": "Lazio",
+   "side": "OVER",
+   "p": 0.7484,
+   "fair": 1.34,
+   "back_at": 1.38,
+   "price": 1.42,
+   "edge": 0.0471,
+   "market_p_over": 0.7042,
+   "R": 143.39,
+   "goals": 8,
+   "won": true,
+   "bfe": 1.42,
+   "pl": 0.399
+  },
+  {
+   "league": "E3",
+   "league_name": "League Two",
+   "date": "2026-12-19",
+   "time": "15:00",
+   "home": "Walsall",
+   "away": "Shrewsbury",
+   "side": "OVER",
+   "p": 0.625,
+   "fair": 1.6,
+   "back_at": 1.67,
+   "price": 1.67,
+   "edge": 0.0228,
+   "market_p_over": 0.5988,
+   "R": 107.5,
+   "goals": 3,
+   "won": true,
+   "bfe": 1.74,
+   "pl": 0.636
   }
  ]
 }
