@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-22 20:52",
+ "updated": "2026-12-25 17:24",
  "model": {
   "measure": "shots_corners",
-  "lam": 1.4209113956986372,
-  "phi1": 0.8479262294682848,
-  "phi2": 0.1908435022766606,
-  "alpha": -2.4076927821598186,
-  "beta1": 0.0038550085394058204,
-  "beta2": 4.1800153602621135,
-  "last_match": "2026-12-21",
-  "n_train": 19061
+  "lam": 1.419251040171336,
+  "phi1": 0.8471019064397947,
+  "phi2": 0.19199904275295784,
+  "alpha": -2.4073207370402265,
+  "beta1": 0.003865808920732266,
+  "beta2": 4.177624471605508,
+  "last_match": "2026-12-22",
+  "n_train": 19062
  },
  "settings": {
   "commission": 0.05,
@@ -17,8 +17,41 @@
   "min_odds": 1.4,
   "max_odds": 4.0
  },
- "fixtures_checked": 1,
- "upcoming": [],
+ "fixtures_checked": 64,
+ "upcoming": [
+  {
+   "league": "E1",
+   "league_name": "Championship",
+   "date": "2026-12-26",
+   "time": "15:00",
+   "home": "Charlton",
+   "away": "Southampton",
+   "side": "OVER",
+   "p": 0.6067,
+   "fair": 1.65,
+   "back_at": 1.72,
+   "price": 1.73,
+   "edge": 0.0275,
+   "market_p_over": 0.578,
+   "R": 110.23
+  },
+  {
+   "league": "E2",
+   "league_name": "League One",
+   "date": "2026-12-26",
+   "time": "15:00",
+   "home": "Oxford",
+   "away": "Plymouth",
+   "side": "OVER",
+   "p": 0.6359,
+   "fair": 1.57,
+   "back_at": 1.64,
+   "price": 1.67,
+   "edge": 0.0407,
+   "market_p_over": 0.5988,
+   "R": 119.91
+  }
+ ],
  "history": [
   {
    "league": "E1",
