@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-29 21:51",
+ "updated": "2027-01-01 18:31",
  "model": {
   "measure": "shots_corners",
-  "lam": 1.4222969826178646,
-  "phi1": 0.8470217003982945,
-  "phi2": 0.19063679939349715,
-  "alpha": -2.402882626849527,
-  "beta1": 0.0037125094790897376,
-  "beta2": 4.188880087966442,
-  "last_match": "2026-12-28",
-  "n_train": 19134
+  "lam": 1.4244692519380102,
+  "phi1": 0.8468304424152793,
+  "phi2": 0.19128193779715413,
+  "alpha": -2.4122539536527015,
+  "beta1": 0.0038110441870415957,
+  "beta2": 4.1944916731569615,
+  "last_match": "2026-12-30",
+  "n_train": 19189
  },
  "settings": {
   "commission": 0.05,
@@ -17,23 +17,23 @@
   "min_odds": 1.4,
   "max_odds": 4.0
  },
- "fixtures_checked": 55,
+ "fixtures_checked": 93,
  "upcoming": [
   {
-   "league": "E2",
-   "league_name": "League One",
-   "date": "2026-12-29",
-   "time": "19:45",
-   "home": "AFC Wimbledon",
-   "away": "Luton",
+   "league": "SP1",
+   "league_name": "La Liga",
+   "date": "2027-01-03",
+   "time": "17:30",
+   "home": "Santander",
+   "away": "Ath Bilbao",
    "side": "OVER",
-   "p": 0.671,
-   "fair": 1.49,
-   "back_at": 1.55,
-   "price": 1.55,
-   "edge": 0.0216,
-   "market_p_over": 0.6452,
-   "R": 111.26
+   "p": 0.7045,
+   "fair": 1.42,
+   "back_at": 1.47,
+   "price": 1.48,
+   "edge": 0.0258,
+   "market_p_over": 0.6757,
+   "R": 117.34
   }
  ],
  "history": [
@@ -376,6 +376,26 @@
    "won": false,
    "bfe": 1.7,
    "pl": -1.0
+  },
+  {
+   "league": "E2",
+   "league_name": "League One",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "home": "AFC Wimbledon",
+   "away": "Luton",
+   "side": "OVER",
+   "p": 0.671,
+   "fair": 1.49,
+   "back_at": 1.55,
+   "price": 1.55,
+   "edge": 0.0216,
+   "market_p_over": 0.6452,
+   "R": 111.26,
+   "goals": 4,
+   "won": true,
+   "bfe": 1.58,
+   "pl": 0.522
   }
  ]
 }
